@@ -20,3 +20,7 @@ Instead of maintaining multiple disconnected resumes, CareerForge AI maintains a
 One career profile. Multiple career paths. Evidence-based resumes.
 
 Never fabricate achievements. Optimize presentation, not facts.
+
+## Product and data design
+
+See [产品与数据设计](docs/产品与数据设计.md) for the core workflows, data to persist, versioning model, and MVP scope.
